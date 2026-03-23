@@ -1,0 +1,172 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+    color: #2c2c2c;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header img {
+    height: 50px;
+}
+
+.header-right {
+    text-align: right;
+    font-size: 14px;
+}
+
+.header-right div {
+    margin-bottom: 4px;
+}
+
+.header-right span {
+    color: #777;
+}
+
+/* CARD */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 28px 20px 15px 20px;
+    /* ⬅ increased from 20px */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    margin-bottom: 24px;
+}
+
+/* ROW SPACING */
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+    /* ⬅ more space */
+}
+
+.col {
+    width: 48%;
+}
+
+/* TITLES */
+.title {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 8px;
+    /* ⬅ increased */
+}
+
+/* TEXT BLOCK */
+.bold {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.muted {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 12px;
+    /* ⬅ added */
+    line-height: 1.5;
+    /* ⬅ improves readability */
+}
+
+/* INFO ROWS */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 6px;
+    /* ⬅ increased */
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    /* ⬅ more breathing */
+}
+
+th {
+    text-align: left;
+    font-size: 12px;
+    color: #777;
+    border-bottom: 1px solid #eee;
+    border-top: 1px solid #eee;
+    padding: 12px 0;
+}
+
+th:not(:first-child),
+td:not(:first-child) {
+    text-align: right;
+}
+
+td {
+    padding: 14px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+/* SUMMARY */
+.summary {
+    width: 320px;
+    margin-left: auto;
+    margin-top: 20px;
+    /* ⬅ more space */
+}
+
+.summary div {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    /* ⬅ increased */
+    font-size: 14px;
+}
+
+/* THANK YOU TEXT */
+.card p {
+    margin-top: 20px;
+}
+
+.summary strong {
+    font-weight: bold;
+}
+
+/* FOOTER */
+.footer {
+    font-size: 13px;
+    color: #555;
+}
+
+.footer ul {
+    margin: 5px 0 15px 20px;
+}
+
+/* PRINT */
+@media print {
+    body {
+        background: #fff;
+        padding: 10px;
+    }
+
+    .card {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
+
+@page {
+    size: A4;
+    margin: 10mm;
+}
